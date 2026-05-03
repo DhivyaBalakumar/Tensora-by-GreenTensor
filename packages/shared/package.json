@@ -1,0 +1,30 @@
+{
+  "name": "@tensora/shared",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Shared TypeScript types and utilities for Tensora",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc --project tsconfig.json",
+    "type-check": "tsc --noEmit",
+    "lint": "eslint src --ext .ts",
+    "test": "vitest run",
+    "test:ci": "vitest run --reporter=verbose"
+  },
+  "devDependencies": {
+    "@types/node": "^20.16.1",
+    "typescript": "^5.5.4",
+    "vitest": "^2.0.5"
+  },
+  "dependencies": {
+    "zod": "^3.23.8"
+  }
+}
