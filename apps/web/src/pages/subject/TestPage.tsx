@@ -231,8 +231,8 @@ function QuestionCard({
           const isWrong = showResults && isSelected && !result?.isCorrect;
           const isRight = showResults && isCorrect;
 
-          let borderColor = colors.gray100;
-          let bgColor = colors.white;
+          let borderColor: string = colors.gray100;
+          let bgColor: string = colors.white;
           let textColor = "#212121";
 
           if (showResults) {

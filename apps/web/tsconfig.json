@@ -13,7 +13,8 @@
       "@tensora/shared/*": ["../../packages/shared/src/*"],
       "@/*": ["./src/*"]
     },
-    "noPropertyAccessFromIndexSignature": false
+    "noPropertyAccessFromIndexSignature": false,
+    "exactOptionalPropertyTypes": false
   },
   "include": ["src/**/*"],
   "exclude": ["node_modules", "dist"]
